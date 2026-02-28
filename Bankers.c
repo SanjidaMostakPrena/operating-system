@@ -1,7 +1,5 @@
 //bankers
 #include <stdio.h>
-
-
 int main() {
     int n, m;  // n = processes, m = resources
 
